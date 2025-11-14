@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="./assets/script.js" defer></script>
+    <link rel="stylesheet" href="./assets/style.css" />
+    <title>ROCK PAPER SCISSOR GAME</title>
+  </head>
+  <body>
+    <h1>📚 ROCK PAPER SCISSOR GAME</h1>
+    <p>Play and Relax Yourself..!</p>
+
+    <div class="btn-container">
+      <div class="board">
+        <div class="names">
+          <div>
+            <h1>User</h1>
+            <div class="result">
+              <h3>WIN - <span id="USER">0</span></h3>
+              <!-- <h3>LOSE - <span>0</span></h3> -->
+            </div>
+          </div>
+
+          <div>
+            <h1>Computer</h1>
+            <div class="result">
+              <h3>WIN - <span id="COMPUTER">0</span></h3>
+              <!-- <h3>LOSE - <span>0</span></h3> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="rock()">ROCK</button>
+      <button onclick="paper()">PAPER</button>
+      <button onclick="scissor()">SCISSOR</button>
+    </div>
+
+    <button onclick="game()">Start</button>
+
+    <div id="output"></div>
+
+    <footer>✨Learn JS With Fun ✨</footer>
+  </body>
+</html>
